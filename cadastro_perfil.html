@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Perfil - Serviços Já</title>
+    <link rel="stylesheet" href="style_perfil.css">
+</head>
+<body>
+    <div class="header">
+        <span class="logo-text-header-center">ServiçosJá</span>
+        <img src="icone.png" alt="Ícone" class="logo-icon-header">
+    </div>
+
+    <div class="profile-container">
+        <div class="top-section">
+            <div class="profile-item">
+                <div class="profile-picture-box">
+                    <div class="camera-icon-box" id="upload-button">
+                        <img src="camera.png" alt="Ícone de Câmera" class="custom-camera-icon">
+                    </div>
+                    <p>Enviar Foto de Perfil</p>
+                    <input type="file" id="file-input" accept="image/*" style="display: none;">
+                </div>
+            </div>
+
+            <div class="profile-item">
+                <div class="bio-box">
+                    <p class="bio-title">Breve Biografia / Lema Pessoal</p>
+                    <textarea class="bio-textarea" id="bio" maxlength="90"></textarea>
+                    <span class="char-count"><span id="current-char-count">0</span>/90</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="service-section">
+            <h2 class="section-title">Sua Primeira Oferta de Serviço</h2>
+            <div class="service-fields-wrapper">
+                <div class="service-fields-left">
+                    <div class="service-item">
+                        <p class="service-label">Categoria</p>
+                        <div class="checkbox-list-container">
+                            <div class="checkbox-list">
+                                <label>
+                                    <input type="checkbox" name="category" value="contratante" id="contratante">
+                                    Contratante
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="category" value="jardinagem">
+                                    Jardinagem
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="category" value="reparos_domesticos">
+                                    Reparos Domésticos
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="category" value="aulas_particulares">
+                                    Aulas Particulares
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="category" value="montagem_de_moveis">
+                                    Montagem de Móveis
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="category" value="limpeza_domesticas">
+                                    Limpeza Doméstica
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="category" value="pintura">
+                                    Pintura
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="category" value="pedreiro">
+                                    Pedreiro
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="category" value="ajudante_de_pedreiro">
+                                    Ajudante de Pedreiro
+                                </label>
+                                <label>
+                                    <input type="checkbox" name="category" value="ajudas_ao_ar_livre">
+                                    Ajudas ao Ar Livre
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-fields-right">
+                    <div class="service-item">
+                        <p class="service-label">Valor</p>
+                        <input type="text" placeholder="" id="service-value">
+                    </div>
+                    <div class="service-item">
+                        <p class="service-label">Descrição</p>
+                        <textarea placeholder="" id="service-description"></textarea>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="buttons-finish">
+            <button class="finish-btn" disabled>Terminar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
